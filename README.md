@@ -46,7 +46,7 @@ The project focuses on fundamental Computer Graphics concepts, including surface
 │   └── ui.js
 ├── modelador.mp4
 └── GravaodeTela2025-05-05142534-ezgif.com
-   
-![alt text](https://github.com/MaduhCrema/Modelador-de-Superficies-B-Splines/blob/master/GravaodeTela2025-05-05142534-ezgif.com-video-to-gif-converter.gif)
+ ```
+
 [![Clique para ver o vídeo](https://img.youtube.com/vi/ID_DO_VIDEO_YOUTUBE/0.jpg)](https://github.com/MaduhCrema/Modelador-de-Superficies-B-Splines/blob/master/modelador.mp4)
 
